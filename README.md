@@ -25,6 +25,9 @@ O objetivo é praticar a criação e execução de templates YAML para provision
 
 
 
+---
+
+
 # ☁️ Desafio AWS CloudFormation – Infraestrutura Automatizada
 
 ## 📌 Descrição
